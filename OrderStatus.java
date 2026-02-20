@@ -1,0 +1,3 @@
+public enum OrderStatus {
+    PLACED, IN_PREPARATION, OUT_FOR_DELIVERY, DELIVERED
+}
